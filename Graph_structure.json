@@ -1,0 +1,71 @@
+{
+  "policies": [
+    {
+      "title": "policy 1 ",
+      "purpose": " policy purpose",
+      "scope": "policy scope",
+      "owner": " policy owner",
+      "status": "policy status",
+      "effective_date": "2025-09-17",
+      "review_date": "2025-09-17",
+      "version": "4.1",
+      "standards": [
+        {
+          "title": "Standard 1",
+          "purpose": "Standard purpose",
+          "scope": "Standard scope",
+          "owner": "Standard owner",
+          "status": "Standard status",
+          "effective_date": "2025-09-16",
+          "review_date": "2025-09-16",
+          "version": "4.2",
+          "text": "Nist 2",
+          "control_mappings": {},
+          "enforcement_level": "level 3",
+          "guidelines": [
+            {
+              "title": "guideline 1",
+              "purpose": "guideline purpose",
+              "scope": "guideline scope",
+              "owner": "guideline owner",
+              "status": "guideline status",
+              "effective_date": "2025-09-19",
+              "review_date": "2025-09-19",
+              "version": "4.8",
+              "text": "Go to step 1",
+              "enforcement_level": " level 5"
+            }
+          ],
+          "baselines": [
+            {
+              "title": "baseline 2",
+              "purpose": "baseline purpose",
+              "scope": "baseline scope",
+              "owner": "baseline owner",
+              "status": "baseline status",
+              "effective_date": "2025-09-20",
+              "review_date": "2025-09-20",
+              "version": "5.0",
+              "text": " click arrow",
+              "applicability": []
+            }
+          ],
+          "procedures": [
+            {
+              "title": "procedure 3",
+              "purpose": "procedure purpose",
+              "scope": "procedure scope",
+              "owner": "procedure owner",
+              "status": "procedure status",
+              "effective_date": "2025-10-20",
+              "review_date": "2025-10-20",
+              "version": "5.6",
+              "text": "follow the steps",
+              "dependencies": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
